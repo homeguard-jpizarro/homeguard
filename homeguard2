@@ -1,0 +1,20 @@
+# 1. Navega a la carpeta de tu proyecto
+cd ruta/a/tu/carpeta/homeguard-app
+
+# 2. Inicializa Git
+git init
+
+# 3. Agrega todos los archivos al repositorio
+git add .
+
+# 4. Haz tu primer commit
+git commit -m "Primer commit: subir HTML y estructura inicial"
+
+# 5. Cambia el nombre de la rama principal a main
+git branch -M main
+
+# 6. Conecta tu repositorio local con GitHub
+git remote add origin https://github.com/TU-USUARIO/homeguard-app.git
+
+# 7. Sube todo a GitHub
+git push -u origin main
